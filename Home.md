@@ -16,15 +16,14 @@ https://enigmatic-brook-39657.herokuapp.com/
 ![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/Heroku%20create.png)
 
 
-## Step 3 - Run the heroku ps:scale web=1 to enable our node app to execute
+## Step 3 - Run the heroku ps:scale web=1 to enable our node app to execute and open the deployed app using heroku
 ![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/Heroku%20ps.png)
 
-## Step 4 - open the deployed app using heroku 
-![]()
   
-## Step 5 - An app is run with the generated URL given by heroku, which is same as the URL which we get after creating a heroku app
+## Step 4 - An app is run with the generated URL given by heroku, which is same as the URL which we get after creating a heroku app
 ![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/running%20app.png)
-![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/Heroku%20dashboard.png)
 
 ## screenshot of app deployed successfully at heroku dashboard 
+![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/Heroku%20dashboard.png)
+
 ![](https://github.com/gouthamgandreddi/ASE-Assignment-10-team-2-2/blob/master/screenshots/depolyed%20app.png)
